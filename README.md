@@ -11,7 +11,6 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
   <img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring AI">
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square" alt="DeepSeek">
   <img src="https://img.shields.io/badge/MCP-工具协议-6d4fc2?style=flat-square" alt="MCP">
   <img src="https://img.shields.io/badge/Agent_Skills-编排-0e7c7b?style=flat-square" alt="Agent Skills">
   <img src="https://img.shields.io/badge/RAG-检索增强-b3541e?style=flat-square" alt="RAG">
