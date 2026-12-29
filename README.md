@@ -10,8 +10,11 @@
   <img src="https://img.shields.io/badge/Spring_Cloud_Alibaba-FF6A00?style=flat-square&logo=alibabacloud&logoColor=white" alt="Spring Cloud Alibaba">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring AI">
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square" alt="DeepSeek">
+  <img src="https://img.shields.io/badge/MCP-工具协议-6d4fc2?style=flat-square" alt="MCP">
+  <img src="https://img.shields.io/badge/Agent_Skills-编排-0e7c7b?style=flat-square" alt="Agent Skills">
+  <img src="https://img.shields.io/badge/RAG-检索增强-b3541e?style=flat-square" alt="RAG">
 </p>
 
 ---
@@ -37,7 +40,7 @@
 | 后端 | Java · Spring Boot · Spring Cloud Alibaba · Dubbo · MyBatis-Plus · Spring Security / JWT |
 | 数据与中间件 | MySQL · Redis / Redisson · Elasticsearch · RocketMQ · Nacos · Seata · Sentinel |
 | AI 应用 | 大模型 API · Spring AI · Agent 编排 · RAG（解析 / Embedding / 检索）· MCP 工具接入 |
-| 前端与工具 | Vue 3 · TypeScript · Docker · Git · Maven |
+| 工具 | Docker · Git · Maven |
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=vHelia3241&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" height="150">
